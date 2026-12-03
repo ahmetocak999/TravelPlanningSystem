@@ -1,8 +1,18 @@
-# React + Vite
+# AI-Powered Travel Planning System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My graduation project at the University of Turkish Aeronautical Association (Computer Engineering, 2025).
 
-Currently, two official plugins are available:
+A web app that creates personalized travel plans. Users enter their preferences (interests, budget, trip length) and the app uses Gemini AI to suggest routes and places to visit. User data is stored in Firebase and synced in real time.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech stack
+- React + Vite
+- Tailwind CSS
+- Gemini AI
+- Firebase
+- Deployed on Vercel
+
+## Run locally
+1. Clone the repo
+2. `npm install`
+3. Add your Gemini and Firebase keys to a `.env` file
+4. `npm run dev`
